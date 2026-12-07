@@ -1,0 +1,297 @@
+[
+  {
+    "id": "q01",
+    "category": "factual",
+    "question": "Within how many hours must cyber security incidents be reported to CERT-In?",
+    "ground_truth_answer": "According to the Cyber Security Directions of 28.04.2022, cyber security incidents must be reported to CERT‑In within 6 hours of noticing the incident or being brought to notice.",
+    "relevant_chunk_ids": [
+      "CERTIn_FAQs_2022__p15__c0",
+      "CERTIn_Directions_2022__p2__c2",
+      "CERTIn_FAQs_2022__p13__c2"
+    ]
+  },
+  {
+    "id": "q02",
+    "category": "factual",
+    "question": "For how many days must entities maintain ICT system logs securely within Indian jurisdiction under CERT-In Directions?",
+    "ground_truth_answer": "Entities such as service providers, intermediaries, data centres, body corporate and Government organisations must maintain ICT system logs securely for a rolling period of 180 days within the Indian jurisdiction.",
+    "relevant_chunk_ids": [
+      "CERTIn_Directions_2022__p3__c1"
+    ]
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "question": "Which Indian time servers must ICT system clocks be synchronized with according to CERT-In Directions?",
+    "ground_truth_answer": "According to the CERT-In Directions, all service providers, intermediaries, data centres, body corporate and Government organisations must connect to the NTP Server of National Informatics Centre (NIC) or National Physical Laboratory (NPL), or with NTP servers traceable to these NTP servers, for synchronisation of all their ICT systems clocks. Entities having ICT infrastructure spanning multiple geographies may also use an accurate and standard time source other than NPL and NIC, provided that their time source shall not deviate from NPL and NIC.",
+    "relevant_chunk_ids": [
+      "CERTIn_FAQs_2022__p17__c1",
+      "CERTIn_FAQs_2022__p17__c0",
+      "CERTIn_Directions_2022__p2__c1"
+    ]
+  },
+  {
+    "id": "q04",
+    "category": "factual",
+    "question": "What is the maximum penalty for failing to take reasonable security safeguards under section 8(5) of the DPDP Act?",
+    "ground_truth_answer": "The maximum penalty is up to two hundred and fifty crore rupees.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p21__c0"
+    ]
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "question": "What is the maximum penalty for breaching the duties of a Data Principal under section 15 of the DPDP Act?",
+    "ground_truth_answer": "According to the Schedule in the Gazette (see the table in excerpt [DPDP_Act_2023__p21__c0] and reiterated in excerpt [DPDP_Act_2023__p21__c1]), a breach of the duties owed by a Data Principal under **section 15** of the DPDP Act is punishable “May extend to **ten thousand rupees**,” which is the highest amount listed for this offence.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p21__c0",
+      "DPDP_Act_2023__p21__c1"
+    ]
+  },
+  {
+    "id": "q06",
+    "category": "factual",
+    "question": "What is the retention time period specified in the DPDP Rules 2025 for large e-commerce entities before erasing unused personal data?",
+    "ground_truth_answer": "For a Data Fiduciary that is an e-commerce entity having not less than two crore registered users in India, the Third Schedule to rule 8(1) specifies a retention period of three years from the latest of the date the Data Principal last approached the Data Fiduciary for the specified purpose or exercise of her rights, or the commencement of the Digital Personal Data Protection Rules, 2025. This applies to all purposes except enabling access to the user account or to virtual tokens stored on the platform that may be used to get money, goods, or services.",
+    "relevant_chunk_ids": [
+      "DPDP_Rules_2025_English_only__p12__c2"
+    ]
+  },
+  {
+    "id": "q07",
+    "category": "factual",
+    "question": "What is the maximum cap on Default Loss Guarantee (DLG) cover under the RBI Digital Lending Directions, 2025?",
+    "ground_truth_answer": "The maximum cap on DLG cover is limited to five per cent of the total amount disbursed under the loan portfolio, i.e., up to ₹1 crore for a ₹20 crore portfolio.",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Lending_2025__p17__c0",
+      "RBI_Digital_Lending_2025__p23__c0",
+      "RBI_Digital_Lending_2025__p22__c1"
+    ]
+  },
+  {
+    "id": "q08",
+    "category": "factual",
+    "question": "What is the minimum cooling-off period a borrower must be given to exit a digital loan under RBI Digital Lending Directions?",
+    "ground_truth_answer": "Under RBI Digital Lending Directions, the cooling‑off period for a digital loan must be set by the Board of the Regulated Entity (RE) in its loan policy, subject to a minimum of one day. During this period the borrower may exit the loan by repaying the principal and proportionate APR without any penalty.",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Lending_2025__p10__c1",
+      "RBI_Digital_Lending_2025__p10__c0"
+    ]
+  },
+  {
+    "id": "q09",
+    "category": "factual",
+    "question": "From what effective date do the RBI Authentication Mechanisms for Digital Payment Transactions Directions, 2025 come into effect?",
+    "ground_truth_answer": "Effective Date: April 01, 2026; all Payment System Providers and Payment System Participants, including banks and non-bank entities, shall ensure compliance with these directions by April 01, 2026, unless indicated otherwise for any specific provision herein.",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Payment_Auth_2025__p2__c1"
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "factual",
+    "question": "Within how many days must a Regulated Entity reply to a customer complaint before the complainant can approach the RBI Ombudsman?",
+    "ground_truth_answer": "A Regulated Entity must reply within 30 days of receipt of the complaint, or within the higher of any RBI/NPCI/Card Network specified time; otherwise the Complainant may approach the RBI Ombudsman if no reply has been received within that period or the Complainant is not satisfied with the reply/resolution. The complaint to the RBI Ombudsman must be made within 90 days from the later of the expiry of that timeline or the date of the last communication from the concerned Regulated Entity.",
+    "relevant_chunk_ids": [
+      "RBI_Ombudsman_Scheme_2026__p18__c1",
+      "RBI_Ombudsman_Scheme_2026__p7__c1",
+      "RBI_Ombudsman_Scheme_2026__p13__c2"
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "multi_passage",
+    "question": "Under CERT-In Directions and FAQs, what types of cyber security incidents are mandated to be reported and what details should be included?",
+    "ground_truth_answer": "Per the CERT-In Cyber Security Directions of 28.04.2022, service providers, intermediaries, data centres, body corporates, and Government organisations must report cyber security incidents within 6 hours, including severe incidents such as denial of service, distributed denial of service, intrusion, spread of computer contaminant including ransomware on public information infrastructure, data breaches or data leaks, large-scale or frequent intrusions into computer resources/websites, and incidents impacting human safety; reporting must provide information to the extent available in the format specified at Annexure II (up to near real-time), with additional details reported later within a reasonable time, and non-compliance constitutes violation of the direction.",
+    "relevant_chunk_ids": [
+      "CERTIn_Directions_2022__p3__c0",
+      "CERTIn_FAQs_2022__p15__c0",
+      "CERTIn_FAQs_2022__p10__c0"
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "multi_passage",
+    "question": "What subscriber information must Data Centres, VPS, Cloud, and VPN providers maintain under CERT-In Directions and for how many years?",
+    "ground_truth_answer": "Data Centres, VPS providers, Cloud Service providers, and VPN Service providers must maintain validated names of subscribers/customers and the period of hire including dates, retaining this information for a period of 5 years or longer as mandated by law.",
+    "relevant_chunk_ids": [
+      "CERTIn_Directions_2022__p3__c1"
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "multi_passage",
+    "question": "Under the DPDP Act 2023 and DPDP Rules 2025, what information must a Data Fiduciary include in a consent notice to a Data Principal?",
+    "ground_truth_answer": "Under the Digital Personal Data Protection Act, 2023 (22 of 2023), the Data Fiduciary must, as soon as practicable, give notice by email, in-app notification or other effective method describing the personal data and the purpose of its processing. The notice must be presented and understandable independently of any other information, in clear and plain language, with the Data Principal able to access its contents in English or any language specified in the Eighth Schedule to the Constitution.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p5__c0",
+      "DPDP_Rules_2025_English_only__p1__c2",
+      "DPDP_Act_2023__p6__c1"
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "multi_passage",
+    "question": "How and within what timeline must a Data Fiduciary intimate the Data Protection Board and affected Data Principals upon a personal data breach?",
+    "ground_truth_answer": "Upon becoming aware of a personal‑data breach, a Data Fiduciary must give intimation to the **Board** and to **each affected Data Principal** “without delay,” describing the breach’s nature, extent, timing, location, consequences, mitigation measures and protective actions; for every Data Principal the notice must be made in a concise, clear and plain manner through her user account or any other communication channel she has registered with the Data Fiduciary.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p7__c3",
+      "DPDP_Rules_2025_English_only__p3__c2"
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "multi_passage",
+    "question": "Which classes of Data Fiduciaries like healthcare or educational institutions receive exemptions regarding processing children's personal data under DPDP Rules?",
+    "ground_truth_answer": "The Central Government may exempt any Data Fiduciary—including those designated as Significant Data Fiduciaries such as educational institutions, clinical or mental health establishments, and allied healthcare professionals—from the obligations under sub‑sections (1) and (3) of section 9 of the DPDP Act, provided the processing of children’s personal data is verifiably safe.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p8__c3",
+      "DPDP_Rules_2025_English_only__p14__c0",
+      "DPDP_Rules_2025_English_only__p13__c2"
+    ]
+  },
+  {
+    "id": "q16",
+    "category": "multi_passage",
+    "question": "Who is eligible to act as a Default Loss Guarantee (DLG) provider and what due diligence must a Regulated Entity perform on them?",
+    "ground_truth_answer": "Under the RBI directions, a Regulated Entity (RE) may act as a Default Loss Guarantee (DLG) provider only when it arranges with a LSP or another RE that is engaged as a LSP and is incorporated as a company under the **Companies Act, 2013**. Before each DLG arrangement the RE must put in place a **Board‑approved policy** covering eligibility criteria, cover scope, monitoring/review, fee details, and must not let the arrangement replace credit appraisal or robust underwriting; it must obtain a declaration from the DLG provider that it can honour its obligations, certify the DLG provider by a **statutory auditor** on the aggregate DLG amount outstanding, number of REs and portfolios and past default rates, and file CIMS reporting by **June 15 2025**, while avoiding DLG for digital‑lending revolving facilities (**Master Direction – Credit Card and Debit Card – Issuance and Conduct, dated April 21 2022**) and for loans covered by CGS administered by trust funds (**Review of Prudential Norms – Risk Weights, dated September 07 2022**).",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Lending_2025__p15__c1",
+      "RBI_Digital_Lending_2025__p15__c0",
+      "RBI_Digital_Lending_2025__p16__c0"
+    ]
+  },
+  {
+    "id": "q17",
+    "category": "multi_passage",
+    "question": "What are the rules for loan disbursal and repayment flow between Regulated Entities, LSPs, and borrowers, including permitted exceptions?",
+    "ground_truth_answer": "Disbursement of a loan by the RE shall always be made into the borrower’s bank account except for disbursals exclusively under statutory or regulatory mandate (of RBI or any other regulator), flow of money between REs for co-lending transactions, and disbursals for specific end use provided the loan is disbursed directly into the bank account of the end-beneficiary; RE shall ensure that in no case disbursal is made to a third-party account, including LSP accounts, except as provided. All loan servicing, repayment, etc. must be executed by the borrower directly in the RE’s bank account without any pass-through/pool account of any third party, including LSP; flow of funds between borrower and RE bank accounts shall not be controlled directly or indirectly by a third party, including LSP; fees, charges, reimbursements payable to LSP are paid directly by RE and not charged to or collected from borrowers separately by LSP. Co-lending arrangements are governed by extant instructions and cover co-lending between REs for non-PSL loans subject to the condition that no third party other than REs in a co-lending transaction shall have direct or indirect control over flow of funds at any point; advances against salary may be disbursed directly to the borrower’s bank account but repaid by the corporate employer by deducting from the borrower’s salary, with repayment directly from the employer’s bank account to RE and no LSP control over flow directly or indirectly.",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Lending_2025__p9__c0",
+      "RBI_Digital_Lending_2025__p9__c1",
+      "RBI_Digital_Lending_2025__p9__c2"
+    ]
+  },
+  {
+    "id": "q18",
+    "category": "multi_passage",
+    "question": "What are the core authentication principles for digital payment transactions in India and which transactions are exempted?",
+    "ground_truth_answer": "The Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025, announced February 08, 2024, require all domestic digital payment transactions to be authenticated by at least two distinct factors, with at least one factor dynamic, unless exempted. Annexure-1 (CO.DPSS.POLC.No. S 668/ 02-14-015 /2025-2026, September 25, 2025) exempts small-value contactless card transactions (DPSS.CO.PD No.752/02.14.003/2020-21, December 04, 2020), recurring e-mandate transactions other than the first (Digital Payments - E-mandate Framework, 2026), select PPIs such as PPI-MTS and Gift PPIs (CO.DPSS.POLC.No.S-479/02.14.006/2021-22, August 27, 2021), NETC transactions (DPSS.CO.PD No.1227/02.31.001/2019-20, December 30, 2019), and small-value offline digital payments (CO.DPSS.POLC.No.S1264/02-14-003/2021-2022, January 03, 2022).",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Payment_Auth_2025__p2__c0",
+      "RBI_Digital_Payment_Auth_2025__p4__c0",
+      "RBI_Digital_Payment_Auth_2025__p7__c0"
+    ]
+  },
+  {
+    "id": "q19",
+    "category": "multi_passage",
+    "question": "What are the grounds and conditions under which a complaint is non-maintainable before the RBI Ombudsman?",
+    "ground_truth_answer": "Under clause 10 of the RBI Ombudsman Scheme, a complaint is maintainable only if it is (a) addressed directly to the RBI Ombudsman (not merely endorsed/marked), (b) lodged personally or by an authorised representative other than an advocate unless the advocate is the aggrieved person, (c) contains complete information as required in clause 11, (d) is not abusive, frivolous or vexatious, and (e) the Complainant has previously filed a complaint in writing or through the Reserve Bank; failure of any of these conditions makes the complaint non‑maintainable. Consequently, the RBI Ombudsman or the RBI Deputy Ombudsman may reject a complaint at any stage (clause 14(2)) for being non‑maintainable, invoking grounds such as lack of service deficiency, compensation beyond their power, lack of diligence, insufficient cause, or the need for elaborate documentary and oral evidence.",
+    "relevant_chunk_ids": [
+      "RBI_Ombudsman_Scheme_2026__p14__c0",
+      "RBI_Ombudsman_Scheme_2026__p7__c0",
+      "RBI_Ombudsman_Scheme_2026__p10__c1"
+    ]
+  },
+  {
+    "id": "q20",
+    "category": "multi_passage",
+    "question": "How can a party appeal against an Award or rejection by the RBI Ombudsman, and what is the time limit for filing the appeal?",
+    "ground_truth_answer": "A Complainant aggrieved by an Award under clause 15(1) may prefer an appeal before the Appellate Authority within 30 days of receipt of the Award, and the Appellate Authority may allow a further period not exceeding 30 days if satisfied of sufficient cause [Excerpt 1(3)]. A Regulated Entity aggrieved by an Award under clause 15(1)(b) may appeal the Appellate Authority within 30 days from receipt of the Complainant's letter of acceptance of the Award, but only with the previous sanction of the Executive Director or an Official of equal rank, and the Appellate Authority may similarly extend the period by up to 30 days [Excerpt 3(2)-(3)]. The Appellate Authority's order shall have the same effect as the Award [Excerpt 1(6)].",
+    "relevant_chunk_ids": [
+      "RBI_Ombudsman_Scheme_2026__p15__c0",
+      "RBI_Ombudsman_Scheme_2026__p13__c2",
+      "RBI_Ombudsman_Scheme_2026__p14__c1"
+    ]
+  },
+  {
+    "id": "q21",
+    "category": "ambiguous",
+    "question": "What is the time limit for reporting a security or data breach?",
+    "ground_truth_answer": "Under the Cyber Security Directions of 28.04.2022, cyber incidents must be reported to CERT-In within 6 hours of noticing the incident or being brought to notice about it. Under the DPDP Rules 2025, a description of the breach must be provided without delay, and updated and detailed information must be submitted within seventy-two hours of becoming aware of the breach, or within a longer period allowed by the Board on written request.",
+    "relevant_chunk_ids": [
+      "CERTIn_FAQs_2022__p15__c0",
+      "DPDP_Rules_2025_English_only__p3__c3",
+      "CERTIn_FAQs_2022__p13__c2"
+    ]
+  },
+  {
+    "id": "q22",
+    "category": "ambiguous",
+    "question": "How long must user records and logs be retained?",
+    "ground_truth_answer": "Under CERT-In Directions 2022, service providers, intermediaries, data centres, body corporates, and government organisations must maintain ICT system logs for a rolling period of 180 days within Indian jurisdiction, while Data Centres, VPS providers, Cloud Service providers, and VPN Service providers must maintain subscriber registration information for 5 years or longer after cancellation/withdrawal. Under DPDP Rules 2025, Data Fiduciaries must retain personal data, associated traffic data, and processing logs for a minimum of one year from the date of processing, unless other laws require longer retention.",
+    "relevant_chunk_ids": [
+      "CERTIn_Directions_2022__p3__c1",
+      "DPDP_Rules_2025_English_only__p4__c1",
+      "DPDP_Rules_2025_English_only__p4__c2"
+    ]
+  },
+  {
+    "id": "q23",
+    "category": "ambiguous",
+    "question": "What is the timeline for grievance redressal?",
+    "ground_truth_answer": "The grievance redressal system must respond within a reasonable period not exceeding ninety days.",
+    "relevant_chunk_ids": [
+      "DPDP_Rules_2025_English_only__p7__c0",
+      "RBI_Ombudsman_Scheme_2026__p7__c0",
+      "RBI_Digital_Lending_2025__p14__c1"
+    ]
+  },
+  {
+    "id": "q24",
+    "category": "ambiguous",
+    "question": "What disclosures must an entity provide to a user or borrower before collecting data or issuing a service?",
+    "ground_truth_answer": "Before collecting data or issuing a service, the entity must disclose the purpose of obtaining borrowers' consent at each stage of interface (RBI_Digital_Lending_2025__p12__c0, iii) and obtain explicit consent before sharing personal information with any third party except where statutorily required (ibid., iv). Additionally, the entity must provide a Key Fact Statement (KFS) per circular no. DOR.STR.REC.13/13.03.00/2024-25 dated April 15, 2024, and ensure digitally signed documents—including KFS, summary of loan product, sanction letter, terms and conditions, account statements, and privacy policies—are automatically sent to the borrower's registered email/SMS upon loan contract execution (RBI_Digital_Lending_2025__p8__c0, iii).",
+    "relevant_chunk_ids": [
+      "RBI_Digital_Lending_2025__p12__c0",
+      "RBI_Digital_Lending_2025__p8__c0"
+    ]
+  },
+  {
+    "id": "q25",
+    "category": "ambiguous",
+    "question": "What are the penalties for non-compliance?",
+    "ground_truth_answer": "The Board may impose a monetary penalty specified in the Schedule after according the person an opportunity to be heard, and all sums realised by way of such penalties are credited to the Consolidated Fund of India.",
+    "relevant_chunk_ids": [
+      "DPDP_Act_2023__p17__c1",
+      "DPDP_Act_2023__p17__c0"
+    ]
+  },
+  {
+    "id": "q26",
+    "category": "unanswerable",
+    "question": "Who won the 2024 ICC Men's T20 World Cup?",
+    "ground_truth_answer": "ABSTAIN",
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "q27",
+    "category": "unanswerable",
+    "question": "What is the SEBI penalty for algorithmic trading violations?",
+    "ground_truth_answer": "ABSTAIN",
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "q28",
+    "category": "unanswerable",
+    "question": "What is the TDS rate on Virtual Digital Assets under Section 115BBH of the Income Tax Act?",
+    "ground_truth_answer": "ABSTAIN",
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "q29",
+    "category": "unanswerable",
+    "question": "What is the maximum administrative fine under EU GDPR Article 83(5)?",
+    "ground_truth_answer": "ABSTAIN",
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "q30",
+    "category": "unanswerable",
+    "question": "What is the GST registration turnover threshold for SaaS businesses in India?",
+    "ground_truth_answer": "ABSTAIN",
+    "relevant_chunk_ids": []
+  }
+]
