@@ -1,4 +1,8 @@
-
+---
+title: RAG Reliability Lab
+sdk: gradio
+app_file: app.py
+---
 # RAG Reliability Lab
 **An Evidence-Grounded Indian Regulatory QA System with Automated Reliability Evaluation**
 

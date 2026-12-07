@@ -7,23 +7,32 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 from src.evaluation import summarize_df
 from src.generation import RAGPipeline
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
+from src.embeddings import FAISS_INDEX_PATH, build_faiss_index
 
 pipeline_state: Dict[str, Any] = {}
 
-
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Load FAISS index, BM25, BGE embeddings, and Cross-Encoder once at startup
+    if not Path(FAISS_INDEX_PATH).exists():
+        build_faiss_index()
     pipeline_state["rag"] = RAGPipeline()
     yield
     pipeline_state.clear()
-
 
 app = FastAPI(
     title="RAG Reliability Lab API",
     description="Evidence-grounded Indian Regulatory QA with Hybrid Reranking, Citations, and 2-Layer Abstention.",
     version="1.0.0",
     lifespan=lifespan,
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 
@@ -52,6 +61,9 @@ class QueryResponse(BaseModel):
     latency_ms: Dict[str, float]
     retrieved_chunks: List[Dict[str, Any]]
 
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse(url="/docs")
 
 @app.get("/health")
 def health_check() -> Dict[str, Any]:
